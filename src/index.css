@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply text-gray-800; }
+.page-bg { background: linear-gradient(135deg, #f9fafb, #f3f4f6); }
+.dark .page-bg { background: linear-gradient(135deg, #0f172a, #111827); }
+.dark body { @apply text-gray-100; }
+.card { @apply bg-white rounded-lg shadow; }
+.dark .card { @apply bg-gray-800 text-gray-100; }
+.input { @apply w-full border border-gray-200 rounded-md px-3 py-2 text-sm bg-white text-gray-800 outline-none focus:border-blue-500; }
+.dark .input { @apply bg-gray-700 border-gray-600 text-gray-100; }
+.input[readonly] { @apply bg-gray-100; }
+.dark .input[readonly] { @apply bg-gray-700; }
+.btn { @apply bg-blue-600 text-white rounded-md px-4 py-2 text-sm hover:bg-blue-700; }
